@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="100%" height="280" role="img" aria-label="Nuclear Desalination India GIS MCDA Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#071324"/>
+      <stop offset="50%" stop-color="#0b2239"/>
+      <stop offset="100%" stop-color="#0f3454"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0.12"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#071324" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#38bdf8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background & Spatial Grid -->
+  <rect width="1200" height="280" rx="14" fill="url(#bgGrad)"/>
+  <rect width="1200" height="280" rx="14" fill="url(#grid)"/>
+  <circle cx="170" cy="140" r="145" fill="url(#glow)"/>
+
+  <!-- Coastal Waves -->
+  <path d="M0 220 Q 220 185 440 218 T 880 212 T 1200 222 L 1200 280 L 0 280 Z" fill="url(#waveGrad)"/>
+  <path d="M0 240 Q 260 212 520 238 T 1040 232 L 1200 242 L 1200 280 L 0 280 Z" fill="#22d3ee" fill-opacity="0.08"/>
+
+  <!-- Nuclear + Water Emblem -->
+  <g transform="translate(155, 136)">
+    <ellipse cx="0" cy="0" rx="68" ry="26" fill="none" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="2" transform="rotate(30)"/>
+    <ellipse cx="0" cy="0" rx="68" ry="26" fill="none" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="2" transform="rotate(-30)"/>
+    <ellipse cx="0" cy="0" rx="68" ry="26" fill="none" stroke="#34d399" stroke-opacity="0.55" stroke-width="2" transform="rotate(90)"/>
+    <!-- Water droplet core -->
+    <path d="M0 -24 C14 -6 20 5 20 14 A20 20 0 1 1 -20 14 C-20 5 -14 -6 0 -24 Z" fill="url(#accentGrad)"/>
+    <circle cx="-6" cy="12" r="4" fill="#ffffff" fill-opacity="0.45"/>
+  </g>
+
+  <!-- Title & Subtitle -->
+  <text x="275" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="36" font-weight="800" fill="#f8fafc" letter-spacing="-0.5">
+    Nuclear Desalination India — GIS MCDA
+  </text>
+  <text x="275" y="132" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="500" fill="#bae6fd">
+    Multi-Criteria Spatial Siting Engine for Nuclear-Coupled Seawater Desalination (RO / MED)
+  </text>
+
+  <!-- Accent Rule -->
+  <rect x="275" y="150" width="540" height="3" rx="1.5" fill="url(#accentGrad)"/>
+
+  <!-- Metric Pills -->
+  <g transform="translate(275, 174)" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600">
+    <rect x="0" y="0" width="160" height="32" rx="6" fill="#0f2942" stroke="#22d3ee" stroke-opacity="0.45"/>
+    <text x="14" y="20" fill="#7dd3fc">CRS: EPSG:7755 (1km)</text>
+
+    <rect x="174" y="0" width="150" height="32" rx="6" fill="#0f2942" stroke="#38bdf8" stroke-opacity="0.45"/>
+    <text x="188" y="20" fill="#bae6fd">AHP CR: 1.05% (&lt;10%)</text>
+
+    <rect x="338" y="0" width="186" height="32" rx="6" fill="#0f2942" stroke="#34d399" stroke-opacity="0.45"/>
+    <text x="352" y="20" fill="#6ee7b7">10 Factors • 5 Masks</text>
+
+    <rect x="538" y="0" width="218" height="32" rx="6" fill="#0f2942" stroke="#22d3ee" stroke-opacity="0.45"/>
+    <text x="552" y="20" fill="#e0f2fe">485 km² Net • Top 10 Sites</text>
+  </g>
+</svg>

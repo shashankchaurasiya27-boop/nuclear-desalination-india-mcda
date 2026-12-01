@@ -1,0 +1,30 @@
+# Python / Jupyter caches
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS & QGIS temporary/backup files
+.DS_Store
+Thumbs.db
+*.qgz~
+*.qmd
+*.aux.xml
+
+# Ignore raw multi-GB datasets by default, but keep lightweight nuclear site CSVs
+data/raw/*
+!data/raw/nuclear_plants.csv
+!data/raw/proposed_nuclear_plants.csv
+
+# Ignore large processed GeoTIFFs (>40 MB), GPKGs, GDBs, and >20 MB exclusion vectors
+data/processed/*.tif
+data/processed/*.tiff
+data/processed/*.gpkg
+data/processed/*.gdb/
+data/processed/india_forests.*
+data/processed/india_protected_areas.*
+data/processed/desalination_suitability_zones_mcda.*
+data/processed/desalination_suitability_zones_mcda_before.*
+data/processed/desalination_suitability_zones_mcda_v2.*

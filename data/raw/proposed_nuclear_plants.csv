@@ -1,0 +1,9 @@
+Plant_Name,State,Units,Capacity_MW,Latitude,Longitude,Type
+Jaitapur,Maharashtra,6,9900,16.5982,73.3441,Coastal
+Kovvada,Andhra Pradesh,6,6600,18.1232,83.8761,Coastal
+Chhaya Mithi Virdi,Gujarat,6,6000,21.5624,72.2356,Coastal
+Haripur,West Bengal,6,6000,21.6121,87.7153,Coastal
+Bhimpur,Madhya Pradesh,4,2800,22.3742,77.9852,Inland
+Gorakhpur,Haryana,4,2800,29.4321,75.6341,Inland
+Mahi Banswara,Rajasthan,4,2800,23.6231,74.4562,Inland
+Chutka,Madhya Pradesh,2,1400,22.7554,80.0821,Inland
